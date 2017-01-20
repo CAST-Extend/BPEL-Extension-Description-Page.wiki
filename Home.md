@@ -181,7 +181,7 @@ No additional information is available
 * SQA UA WSDL Service
 
 ## 5.3 Links
-Currently details not available
+No additional information is available
 
 ## 5.4 Quality Rules
 * BPEL: Avoid processes with high depth
