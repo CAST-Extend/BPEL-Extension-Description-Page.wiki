@@ -32,46 +32,22 @@ The table below indicates the current version of the Extension and history of v
 ## 2.1 CAST AIP Compatibility
 The following table gives the list of CAST AIP configurations where the Extension has been implemented: 
 
-* CAST AIP release: 8.1
-* Has previously worked: Yes
-* In Version of Extension: Current version (V1.2)
-
----
-
-* CAST AIP release: 8.0
-* Has previously worked: Yes
-* In Version of Extension: Current version (V1.2)8.0
+|CAST AIP Release   | Has previously worked |  In version of Extension |
+| ------------- | ----------------- |  ------------------ | -------------   |
+| 8.1  | Yes   | Current version (V1.2)   |
+| 8.0   | Yes   | Current version (V1.2)   |
 
 ## 2.2 Other Technology Compatibility
 No additional information is available 
 
 ## 2.3 Recent Implementation
 
-* Date: July 2010
-* CAST Version: V6.4
-* Extension Version: V0.5
-* Key Notes: Turkcell
-
----
-
-* Date: April 2015
-* CAST Version: v7.3.x (CSS and ORA)
-* Extension Version: V1.1
-* Key Notes: DoS (Department of State), AT&T, Many GAIC implementations, mostly for WSDL analysis
-
----
-
-* Date: July 2015
-* CAST Version: v7.3.x (CSS and ORA)
-* Extension Version: V1.2
-* Key Notes: DoS (Department of State)
-
----
-
-* Date: November 2016
-* CAST Version: 7.3.x,8.1.x
-* Extension Version: V1.2
-* Key Notes: Current version
+| Date   | CAST version |  Extension version | Key notes   |
+| ------------- | ----------------- |  ------------------ | -------------   |
+| July 2010   | V6.4   | V0.5   | Turkcell   |
+| April 2015   | v7.3.x (CSS and ORA)   | V1.1   | DoS (Department of State), AT&T, Many GAIC implementations, mostly for WSDL analysis   |
+| July 2015   | v7.3.x (CSS and ORA)   | V1.2   | DoS (Department of State)   |
+| November 2016   | 7.3.x,8.1.x   | V1.2   | Current version   |
 
 # 3. Prerequisites & Installation
 
@@ -120,24 +96,11 @@ In case of UA/UI, the Extension is extending technology coverage for CAST opera
 
 The source code for BPEL/WSDL need to be delivered with the following file extensions:
 
-* Source code type: BPEL XML file
-* Required extension: *.bpel
-* M/O (Mandatory/Optional): Mandatory
-* Comments: None
-
----
-
-* Source code type: BPEL XML extension file
-* Required extension: *.bpelex
-* M/O (Mandatory/Optional): Optional
-* Comments: Must be delivered if exists
-
----
-
-* Source code type: WSDL file
-* Required extension: *.wsdl
-* M/O (Mandatory/Optional): Optional
-* Comments: Must be delivered if exists. The package also handle the WSDL
+| Source code type   | Required extension |  Mandatory/Optional | Comments   |
+| ------------- | ----------------- |  ------------------ | -------------   |
+| BPEL XML file   | *.bpel   | Mandatory   |    |
+| BPEL XML extension file   | *.bpelex   | Optional   | Must be delivered if exists   |
+| WSDL file   | *.wsdl   | Optional   | Must be delivered if exists. The package also handle the WSDL   |
 
 ### Pre-processors for UAs/UIs
 Not applicable
