@@ -40,15 +40,6 @@ The following table gives the list of CAST AIP configurations where the Extensi
 ## 2.2 Other Technology Compatibility
 No additional information is available 
 
-## 2.3 Recent Implementation
-
-| Date   | CAST version |  Extension version | Key notes   |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| July 2010   | V6.4   | V0.5   | Turkcell   |
-| April 2015   | v7.3.x (CSS and ORA)   | V1.1   | DoS (Department of State), AT&T, Many GAIC implementations, mostly for WSDL analysis   |
-| July 2015   | v7.3.x (CSS and ORA)   | V1.2   | DoS (Department of State)   |
-| November 2016   | 7.3.x,8.1.x   | V1.2   | Current version   |
-
 # 3. Prerequisites & Installation
 
 ## 3.1 Prerequisites
